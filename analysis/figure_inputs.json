@@ -1,0 +1,32 @@
+{
+  "figure_4": {
+    "baseline_estimate": -2.295,
+    "source_note": "Manuscript figure annotation; baseline H=1 minus H=0 estimate."
+  },
+  "figure_5": {
+    "components": [
+      {
+        "label": "Gross PnL change",
+        "value": -0.21835481498103612,
+        "color": "#2878A5"
+      },
+      {
+        "label": "Spread-cost saving",
+        "value": 0.119,
+        "color": "#E58B3A",
+        "annotation": "above"
+      },
+      {
+        "label": "Temporary-impact saving",
+        "value": 1.46,
+        "color": "#C65353"
+      }
+    ],
+    "net_pnl_effect": 1.3609204074349415,
+    "x_limits": [
+      -0.38,
+      1.82
+    ],
+    "source_note": "Values transcribed from the manuscript's original figure-generation script; they are not recalculated from the supplied descriptive CSV files."
+  }
+}
